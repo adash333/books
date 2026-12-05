@@ -15,6 +15,8 @@
 
 ## 大学入試 かんたん！自由英作文
 
+本は Amazon で販売しています：[Kindle 版](https://www.amazon.co.jp/dp/B0HTKKGXJY)（Kindle+ の読み放題の対象）・[紙の本](https://www.amazon.co.jp/dp/B0HTV3BXMG)
+
 | ページ | 中身 |
 |----|----------------|
 | [読者用ページ](jiyu-eisakubun/) | 大学入試の自由英作文の、大学ごとの出題の形と語数（新しい入試の情報が入るたびに更新） |

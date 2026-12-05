@@ -2,6 +2,8 @@
 
 『大学入試 かんたん！自由英作文』の読者のためのページです。
 
+本は Amazon で販売しています：[Kindle 版](https://www.amazon.co.jp/dp/B0HTKKGXJY)（Kindle+ の読み放題の対象）・[紙の本](https://www.amazon.co.jp/dp/B0HTV3BXMG)
+
 - [大学入試の自由英作文：出題の形と語数](#exam)
 - [AI に貼る頼み方（第15章）](#ai-prompts)
 - [印刷用シート：自分で採点するチェック表（付録B）](#check-sheet)
